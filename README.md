@@ -1,6 +1,6 @@
 ### Azlaan Ranjha
 
-I'm working towards a career in applied AI: models for signals, images and machines, tested on data they haven't seen. M.Sc. Electrical Engineering student (Smart Information Processing) at the University of Stuttgart.
+M.Sc. Electrical Engineering student (Smart Information Processing) at the University of Stuttgart, heading for applied AI: models for signals, images and machines, tested on data they haven't seen.
 
 At Rennteam Uni Stuttgart I'm developing a C++ algorithm that learns, lap by lap, how much grip our driverless race car can use, in simulation so far. Earlier: brain-age estimation from MRI at A*STAR Singapore, and a [first-author preprint](https://arxiv.org/abs/2310.13965) on neural-network ECG classification.
 
@@ -17,4 +17,4 @@ At Rennteam Uni Stuttgart I'm developing a C++ algorithm that learns, lap by lap
 
 Apart from the vision project, these were built with AI-assisted programming tools. Each of those repos also lists the targets it missed.
 
-**Looking for a Werkstudent or HiWi role in machine learning or AI engineering, Stuttgart region, from January 2027.** [Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
+**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027:** software and AI, data analysis, signal processing, test and measurement, or electrical and automation engineering. [Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
