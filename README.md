@@ -11,7 +11,7 @@ I turn noisy measurements into reliable estimates: signal processing, state esti
 
 The three estimation projects are tested in simulation and on public recordings. Limits were fixed before the held-out data was scored once, and missed limits are reported.
 
-| Project | What it does | Result on held-out recordings |
+| Project | What it does | Result on held-out data |
 |---|---|---|
 | [**FMCW MIMO radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | 77 GHz raw ADC data to object tracks: range-Doppler FFT, CFAR, angle estimation, EKF tracking | Finds 81 % of moving road users within 2 m (limit 80 %). Tracking accuracy 0.598, limit 0.60, missed |
 | [**Vehicle state estimation**](https://github.com/Azlaan20/vehicle-state-estimation) | Sideslip, yaw rate and road friction from standard sensors, EKF against UKF | Sideslip error 0.15° RMS on 115 s of race-car driving (limit 0.30°) |
