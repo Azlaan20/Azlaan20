@@ -18,7 +18,7 @@ The three estimation projects are tested in simulation and on public recordings.
 | [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | 2RC cell model from pulse tests, then EKF, UKF and adaptive EKF | Mean error 1.2 percentage points with the adaptive EKF. The standard EKF reaches 2.3, limit 1.5, missed |
 | [**Industrial incident triage**](https://github.com/Azlaan20/industrial-ai-ops-validation) | Sorts shop-floor reports, quotes the matching manual passage and waits for a person to approve. [Live demo](https://azlaan20.github.io/industrial-ai-ops-validation/) | Synthetic data only: macro-F1 0.849 (target 0.85, missed), 14 of 15 safety cases escalated (target: all, missed) |
 
-These four are independent projects developed with AI-assisted programming tools. They have not been independently reviewed yet.
+These four are independent projects developed with AI-assisted programming tools. They have not been independently reviewed yet. For the triage project I provided the brief, the safety limits and the starter project.
 
 **Team coursework at NUST:** [pose and gesture recognition](https://github.com/Azlaan20/Computer_Vision_Project) · [EEG filtering in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project) · [line-following robot](https://github.com/Azlaan20/Arduino_Self_Driving_Car) · [Holter monitor case study](https://azlaan20.github.io/headstarterai.github.io/projects/holter-monitor/)
 
@@ -34,5 +34,5 @@ First author of a 2023 preprint on a wireless Holter monitor with ECG classifica
 ## Tools
 
 - **Daily use:** Python (NumPy, SciPy, pandas, pytest), MATLAB/Simulink, Git, Linux
-- **Working knowledge:** C++, ROS 2, Docker, PyTorch, FastAPI
+- **Working knowledge:** C++, ROS 2, Docker, PyTorch
 - **Methods:** Kalman filtering, detection theory, system identification, radar processing, validation on held-out data
