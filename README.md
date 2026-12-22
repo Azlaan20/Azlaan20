@@ -7,7 +7,7 @@ At Rennteam Uni Stuttgart I'm developing a C++ algorithm that learns, lap by lap
 [![Incident triage dashboard: a reported pump leak with quoted manual passages and approve, correct and reject buttons](assets/incident-triage.png)](https://azlaan20.github.io/industrial-ai-ops-validation/)
 
 **Machine learning**
-- [**industrial-ai-ops-validation**](https://github.com/Azlaan20/industrial-ai-ops-validation): incident triage with embeddings, a trained classifier and quoted sources. A person approves every step. Macro-F1 0.849 on unseen synthetic tickets, against 0.335 for keywords. [Live demo](https://azlaan20.github.io/industrial-ai-ops-validation/)
+- [**industrial-ai-ops-validation**](https://github.com/Azlaan20/industrial-ai-ops-validation): incident triage with embeddings, a trained classifier and quoted sources. I set the brief and the safety limits, and a person approves every dispatch. Macro-F1 0.849 on unseen synthetic tickets, against 0.335 for keywords. [Live demo](https://azlaan20.github.io/industrial-ai-ops-validation/)
 - [**Computer_Vision_Project**](https://github.com/Azlaan20/Computer_Vision_Project): real-time pose, depth and gestures with MediaPipe and MiDaS. Team of two.
 
 **Perception and estimation**
