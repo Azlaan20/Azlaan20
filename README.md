@@ -1,20 +1,39 @@
-### Azlaan Ranjha
+# Hi, I'm Azlaan 👋
 
-M.Sc. Electrical Engineering student (Smart Information Processing) at the University of Stuttgart, heading for applied AI: models for signals, images and machines, tested on data they haven't seen.
+M.Sc. Electrical Engineering student at the University of Stuttgart, on the way to applied AI: models for signals, images and machines.
 
-At Rennteam Uni Stuttgart I'm developing a C++ algorithm that learns, lap by lap, how much grip our driverless race car can use, in simulation so far. Earlier: brain-age estimation from MRI at A*STAR Singapore, and a [first-author preprint](https://arxiv.org/abs/2310.13965) on neural-network ECG classification.
+**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, data analysis, signal processing, testing, electrical or automation engineering.
+
+[Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
+
+## What I'm working on
+
+In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++ algorithm that learns, lap by lap, how much grip our race car can use. It is tested in simulation so far, and the team's code stays private.
+
+## Featured projects
 
 [![Incident triage dashboard: a reported pump leak with quoted manual passages and approve, correct and reject buttons](assets/incident-triage.png)](https://azlaan20.github.io/industrial-ai-ops-validation/)
 
-**Machine learning**
-- [**industrial-ai-ops-validation**](https://github.com/Azlaan20/industrial-ai-ops-validation): incident triage with embeddings, a trained classifier and quoted sources. I set the brief and the safety limits, and a person approves every dispatch. Macro-F1 0.849 on unseen synthetic tickets, against 0.335 for keywords. [Live demo](https://azlaan20.github.io/industrial-ai-ops-validation/)
-- [**Computer_Vision_Project**](https://github.com/Azlaan20/Computer_Vision_Project): real-time pose, depth and gestures with MediaPipe and MiDaS. Team of two.
+| Project | What it does | Tested result | Stack |
+|---|---|---|---|
+| [**Incident triage**](https://github.com/Azlaan20/industrial-ai-ops-validation) ([demo](https://azlaan20.github.io/industrial-ai-ops-validation/)) | Sorts incident reports, quotes the manual, lets a person decide | Macro-F1 0.849 on unseen synthetic tickets, keywords reach 0.335 | FastAPI, ONNX, n8n |
+| [**ECG heartbeat classifier**](https://github.com/Azlaan20/Cloud_Connected_Wireless_Holter_Monitor) | Small neural network for normal and abnormal heartbeats | 98.1 % balanced accuracy, 93.2 % in a harder test | TensorFlow |
+| [**Hand gestures**](https://github.com/Azlaan20/Computer_Vision_Project) ([demo](https://azlaan20.github.io/Computer_Vision_Project/)) | Recognises gestures from a camera image | 91 % of single video frames right, on people it had never seen | MediaPipe, OpenCV |
+| [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
+| [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | Estimates how full a battery is | 1.24 percentage points error on a real cell | Kalman filters |
+| [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, target 0.30° missed | Kalman filters |
 
-**Perception and estimation**
-- [**fmcw-radar-pipeline**](https://github.com/Azlaan20/fmcw-radar-pipeline): raw 77 GHz radar to object tracks. Finds 81 % of moving road users in public recordings.
-- [**vehicle-state-estimation**](https://github.com/Azlaan20/vehicle-state-estimation): sideslip and road friction with Kalman filters. 0.15° error on recorded race-car driving.
-- [**battery-soc-estimation**](https://github.com/Azlaan20/battery-soc-estimation): state of charge on real cells. 1.2 percentage points error.
+More: [ECG filtering](https://github.com/Azlaan20/ecg-signal-validation) · [Process control and fault detection](https://github.com/Azlaan20/industrial-process-validation) · [EEG filters in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project)
 
-Apart from the vision project, these were built with AI-assisted programming tools. Each of those repos also lists the targets it missed.
+The 2026 projects were built with AI-assisted programming tools. Each repo also lists the targets it missed.
 
-**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027:** software and AI, data analysis, signal processing, test and measurement, or electrical and automation engineering. [Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
+## Technology stack
+
+- **Languages:** Python, C++, MATLAB, JavaScript
+- **AI and data:** TensorFlow, scikit-learn, OpenCV, MediaPipe, NumPy, SciPy
+- **Engineering:** Simulink, ROS 2, ESP32, Arduino, PLC and SCADA
+- **Tools:** Git, GitHub Actions, Docker, Linux
+
+## Before
+
+Research on brain-age estimation from MRI at A*STAR in Singapore, eight months in a petrochemical plant, and a first-author [preprint](https://arxiv.org/abs/2310.13965) on ECG classification with neural networks.
