@@ -16,7 +16,7 @@ In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++
 
 | Project | What it does | Tested result | Stack |
 |---|---|---|---|
-| [**Incident triage**](https://github.com/Azlaan20/industrial-ai-ops-validation) ([demo](https://azlaan20.github.io/industrial-ai-ops-validation/)) | Sorts incident reports, quotes the manual, lets a person decide | Macro-F1 0.916 on 94 new synthetic tickets, keywords reach 0.468 | FastAPI, ONNX, n8n |
+| [**Incident triage**](https://github.com/Azlaan20/industrial-ai-ops-validation) ([demo](https://azlaan20.github.io/industrial-ai-ops-validation/)) | Sorts incident reports, quotes the manual, lets a person decide | Macro-F1 0.878 on 103 new synthetic tickets, keywords reach 0.383 | FastAPI, ONNX, n8n |
 | [**ECG heartbeat classifier**](https://github.com/Azlaan20/Cloud_Connected_Wireless_Holter_Monitor) | Small neural network for normal and abnormal heartbeats | 98.1 % balanced accuracy, 93.2 % in a harder test | TensorFlow |
 | [**Hand gestures**](https://github.com/Azlaan20/Computer_Vision_Project) ([demo](https://azlaan20.github.io/Computer_Vision_Project/)) | Recognises gestures from a camera image | 91 % of single video frames right, on people it had never seen | MediaPipe, OpenCV |
 | [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
