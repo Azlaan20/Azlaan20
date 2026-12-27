@@ -1,8 +1,8 @@
 # Hi, I'm Azlaan 👋
 
-M.Sc. Electrical Engineering student at the University of Stuttgart, on the way to applied AI: models for signals, images and machines.
+M.Sc. Electrical Engineering student at the University of Stuttgart, on the way to applied AI: models for signals, images and machines, down to the microcontroller.
 
-**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, data analysis, signal processing, testing, electrical or automation engineering.
+**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, data analysis, embedded software, signal processing, testing, electrical or automation engineering.
 
 [Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
 
@@ -17,15 +17,15 @@ In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++
 | Project | What it does | Tested result | Stack |
 |---|---|---|---|
 | [**Incident triage**](https://github.com/Azlaan20/industrial-ai-ops-validation) ([demo](https://azlaan20.github.io/industrial-ai-ops-validation/)) | Sorts incident reports, quotes the manual, lets a person decide | Macro-F1 0.878 on 103 new synthetic tickets, keywords reach 0.383 | FastAPI, ONNX, n8n |
-| [**ECG heartbeat classifier**](https://github.com/Azlaan20/Cloud_Connected_Wireless_Holter_Monitor) | Small neural network for normal and abnormal heartbeats | 98.1 % balanced accuracy, 93.2 % in a harder test | TensorFlow |
-| [**Hand gestures**](https://github.com/Azlaan20/Computer_Vision_Project) ([demo](https://azlaan20.github.io/Computer_Vision_Project/)) | Recognises gestures from a camera image | 91 % of single video frames right, on people it had never seen | MediaPipe, OpenCV |
-| [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
-| [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | Estimates how full a battery is | 1.24 percentage points error on a real cell | Kalman filters |
-| [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, target 0.30° missed | Kalman filters |
 | [**Embedded filters**](https://github.com/Azlaan20/embedded-dsp-engine) ([demo](https://azlaan20.github.io/embedded-dsp-engine/)) | Filters sensor signals on a microcontroller | Error below 0.005 % for 500 random filters, on an emulated chip | C++, fixed point |
 | [**Line follower firmware**](https://github.com/Azlaan20/line-follower-firmware) ([demo](https://azlaan20.github.io/line-follower-firmware/)) | Steers a small robot and stops it when something breaks | 100 % of 1,400 simulated tracks completed without a fault, no real robot yet | C++, Arduino |
+| [**Hand gestures**](https://github.com/Azlaan20/Computer_Vision_Project) ([demo](https://azlaan20.github.io/Computer_Vision_Project/)) | Recognises gestures from a camera image | 91 % of single video frames right, on people it had never seen | MediaPipe, OpenCV |
+| [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
+| [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | Estimates how full a battery is | 1.1 and 1.2 percentage points error on two unseen real cells, weaker in the cold | Kalman filters |
+| [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, target 0.30° missed | Kalman filters |
+| [**ECG heartbeat detection**](https://github.com/Azlaan20/ecg-signal-validation) ([demo](https://azlaan20.github.io/ecg-signal-validation/)) | Cleans ECG signals and finds the heartbeats | 99.9 % of 53,617 beats found, a simple detector is as good or better in strong noise | NumPy, SciPy |
 
-More: [ECG filtering](https://github.com/Azlaan20/ecg-signal-validation) · [Process control and fault detection](https://github.com/Azlaan20/industrial-process-validation) · [EEG filters in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project)
+More: [Process control and fault detection](https://github.com/Azlaan20/industrial-process-validation) · [EEG filters in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project)
 
 The 2026 projects were built with AI-assisted programming tools. Each repo also lists the targets it missed.
 
@@ -33,8 +33,8 @@ The 2026 projects were built with AI-assisted programming tools. Each repo also 
 
 - **Languages:** Python, C++, MATLAB, JavaScript
 - **AI and data:** TensorFlow, scikit-learn, OpenCV, MediaPipe, NumPy, SciPy
-- **Engineering:** Simulink, ROS 2, ESP32, Arduino, PLC and SCADA
-- **Tools:** Git, GitHub Actions, Docker, Linux
+- **Embedded and engineering:** ESP32, Arduino, fixed-point filters, ROS 2, Simulink, PLC and SCADA
+- **Tools:** Git, CMake, GitHub Actions, Docker, Linux
 
 ## Before
 
