@@ -22,6 +22,8 @@ In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++
 | [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
 | [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | Estimates how full a battery is | 1.24 percentage points error on a real cell | Kalman filters |
 | [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, target 0.30° missed | Kalman filters |
+| [**Embedded filters**](https://github.com/Azlaan20/embedded-dsp-engine) ([demo](https://azlaan20.github.io/embedded-dsp-engine/)) | Filters sensor signals on a microcontroller | Error below 0.005 % for 500 random filters, on an emulated chip | C++, fixed point |
+| [**Line follower firmware**](https://github.com/Azlaan20/line-follower-firmware) ([demo](https://azlaan20.github.io/line-follower-firmware/)) | Steers a small robot and stops it when something breaks | 100 % of 1,400 simulated tracks completed without a fault, no real robot yet | C++, Arduino |
 
 More: [ECG filtering](https://github.com/Azlaan20/ecg-signal-validation) · [Process control and fault detection](https://github.com/Azlaan20/industrial-process-validation) · [EEG filters in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project)
 
