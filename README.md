@@ -1,6 +1,6 @@
-# Hi, I'm Azlaan 👋
+# Azlaan Ranjha
 
-M.Sc. Electrical Engineering student at the University of Stuttgart, on the way to applied AI: models for signals, images and machines, down to the microcontroller.
+I study electrical engineering (M.Sc.) at the University of Stuttgart. Most of my projects are about signals: radar, ECG, batteries, vehicle sensors, and getting the filters to run on a microcontroller.
 
 **Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, embedded software, testing, signal processing, data analysis, electrical or automation engineering.
 
@@ -10,7 +10,7 @@ M.Sc. Electrical Engineering student at the University of Stuttgart, on the way 
 
 In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++ algorithm that learns, lap by lap, how much grip our race car can use. It is tested in simulation so far, and the team's code stays private.
 
-## Featured projects
+## Projects
 
 [![Incident triage dashboard: a reported pump leak with quoted manual passages and buttons to write a work order, correct or reject](assets/incident-triage.png)](https://azlaan20.github.io/industrial-ai-ops-validation/)
 
@@ -29,7 +29,7 @@ More: [Process control and fault detection](https://github.com/Azlaan20/industri
 
 The 2026 projects were built with AI-assisted programming tools and have not been reviewed by anyone else. In the latest tests the limits were set beforehand, and each repo also lists the ones it missed.
 
-## Technology stack
+## Tools I use
 
 - **Languages:** Python, C++, MATLAB, JavaScript
 - **AI and data:** TensorFlow, scikit-learn, OpenCV, MediaPipe, NumPy, SciPy
