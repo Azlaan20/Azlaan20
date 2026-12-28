@@ -2,7 +2,7 @@
 
 M.Sc. Electrical Engineering student at the University of Stuttgart, on the way to applied AI: models for signals, images and machines, down to the microcontroller.
 
-**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, data analysis, embedded software, signal processing, testing, electrical or automation engineering.
+**Looking for a Werkstudent or HiWi role in the Stuttgart region from January 2027**, up to 20 hours a week: software, embedded software, testing, signal processing, data analysis, electrical or automation engineering.
 
 [Portfolio](https://azlaan20.github.io/headstarterai.github.io/) · [LinkedIn](https://www.linkedin.com/in/azlaan-ranjha/) · [Contact](https://azlaan20.github.io/headstarterai.github.io/contact/)
 
@@ -22,19 +22,19 @@ In the Formula Student Driverless team at Rennteam Uni Stuttgart I develop a C++
 | [**Hand gestures**](https://github.com/Azlaan20/Computer_Vision_Project) ([demo](https://azlaan20.github.io/Computer_Vision_Project/)) | Recognises gestures from a camera image | 91 % of single video frames right, on people it had never seen | MediaPipe, OpenCV |
 | [**Car radar**](https://github.com/Azlaan20/fmcw-radar-pipeline) | Turns raw 77 GHz radar data into tracked objects | Finds 92 % of moving objects in public recordings | NumPy, SciPy |
 | [**Battery state of charge**](https://github.com/Azlaan20/battery-soc-estimation) | Estimates how full a battery is | 1.1 and 1.2 percentage points error on two unseen real cells, weaker in the cold | Kalman filters |
-| [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, target 0.30° missed | Kalman filters |
+| [**Vehicle state**](https://github.com/Azlaan20/vehicle-state-estimation) | Estimates how much a car slides | 0.58° error on real race-car drives, 0.39° with GNSS, target 0.30° missed | Kalman filters |
 | [**ECG heartbeat detection**](https://github.com/Azlaan20/ecg-signal-validation) ([demo](https://azlaan20.github.io/ecg-signal-validation/)) | Cleans ECG signals and finds the heartbeats | 99.9 % of 53,617 beats found, a simple detector is as good or better in strong noise | NumPy, SciPy |
 
 More: [Process control and fault detection](https://github.com/Azlaan20/industrial-process-validation) · [EEG filters in MATLAB](https://github.com/Azlaan20/DSP_Semester_Project)
 
-The 2026 projects were built with AI-assisted programming tools. Each repo also lists the targets it missed.
+The 2026 projects were built with AI-assisted programming tools and have not been reviewed by anyone else. In the latest tests the limits were set beforehand, and each repo also lists the ones it missed.
 
 ## Technology stack
 
 - **Languages:** Python, C++, MATLAB, JavaScript
 - **AI and data:** TensorFlow, scikit-learn, OpenCV, MediaPipe, NumPy, SciPy
 - **Embedded and engineering:** ESP32, Arduino, fixed-point filters, ROS 2, Simulink, PLC and SCADA
-- **Tools:** Git, CMake, GitHub Actions, Docker, Linux
+- **Testing and tools:** pytest, Playwright, CMake, Git, GitHub Actions, Docker, Linux
 
 ## Before
 
